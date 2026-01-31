@@ -1,0 +1,115 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - table [ref=e3]:
+      - rowgroup [ref=e4]:
+        - row "hello Can't Read Tamil Properly ? Click Here To Install Tamil Font . Login / Register" [ref=e5]:
+          - cell "hello" [ref=e6]
+          - cell "Can't Read Tamil Properly ? Click Here To Install Tamil Font ." [ref=e7]:
+            - text: Can't Read Tamil Properly ?
+            - link "Click Here" [ref=e8] [cursor=pointer]:
+              - /url: Fonts.aspx
+            - text: To Install Tamil Font .
+          - cell "Login / Register" [ref=e9]:
+            - table [ref=e10]:
+              - rowgroup [ref=e11]:
+                - row "Login / Register" [ref=e12]:
+                  - cell [ref=e13]
+                  - cell "Login / Register" [ref=e14]:
+                    - link "Login / Register" [ref=e15] [cursor=pointer]:
+                      - /url: Register.aspx
+    - table [ref=e16]:
+      - rowgroup [ref=e17]:
+        - row "Online Tamil Tools" [ref=e18]:
+          - cell "Online Tamil Tools" [ref=e19]:
+            - heading "Online Tamil Tools" [level=1] [ref=e20]
+        - row "Conversion Dictionary Tamil Search Export To Image Fonts Help FAQ" [ref=e21]:
+          - cell "Conversion Dictionary Tamil Search Export To Image Fonts Help FAQ" [ref=e22]:
+            - generic:
+              - list:
+                - listitem [ref=e23]:
+                  - link "Conversion" [ref=e24] [cursor=pointer]:
+                    - /url: ./
+                - listitem [ref=e25]:
+                  - link "Dictionary" [ref=e26] [cursor=pointer]:
+                    - /url: Dictionary.aspx
+                - listitem [ref=e27]:
+                  - link "Tamil Search" [ref=e28] [cursor=pointer]:
+                    - /url: Search.aspx
+                - listitem [ref=e29]:
+                  - link "Export To Image" [ref=e30] [cursor=pointer]:
+                    - /url: Export.aspx
+                - listitem [ref=e31]:
+                  - link "Fonts" [ref=e32] [cursor=pointer]:
+                    - /url: Fonts.aspx
+                - listitem [ref=e33]:
+                  - link "Help" [ref=e34] [cursor=pointer]:
+                    - /url: Comments.aspx
+                - listitem [ref=e35]:
+                  - link "FAQ" [ref=e36] [cursor=pointer]:
+                    - /url: How-To-Write.aspx
+        - row "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Traditional Tamil clothing sarees Tamil language tutor services Professional translation service Advertisement" [ref=e37]:
+          - cell "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Traditional Tamil clothing sarees Tamil language tutor services Professional translation service Advertisement" [ref=e38]:
+            - table [ref=e39]:
+              - rowgroup [ref=e40]:
+                - row "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Traditional Tamil clothing sarees Tamil language tutor services Professional translation service Advertisement" [ref=e41]:
+                  - cell "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Traditional Tamil clothing sarees Tamil language tutor services Professional translation service Advertisement" [ref=e42]:
+                    - table [ref=e43]:
+                      - rowgroup [ref=e44]:
+                        - row "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil) These are topics related to the article that might interest you Traditional Tamil clothing sarees Tamil language tutor services Professional translation service" [ref=e45]:
+                          - cell "English To Tamil Conversion Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil)" [ref=e46]:
+                            - table [ref=e47]:
+                              - rowgroup [ref=e48]:
+                                - row "English To Tamil Conversion" [ref=e49]:
+                                  - cell "English To Tamil Conversion" [ref=e50]:
+                                    - heading "English To Tamil Conversion" [level=1] [ref=e51]
+                                - row "Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil)" [ref=e52]:
+                                  - cell "Type in English and press space(add space) to get converted to tamil Save Export Do not copy paste type yourself word by word. eg:tamil blog or your name வணக்கம் (Press Ctrl+g to toggle between English and Tamil)" [ref=e53]:
+                                    - table [ref=e54]:
+                                      - rowgroup [ref=e55]:
+                                        - row "Type in English and press space(add space) to get converted to tamil" [ref=e56]:
+                                          - cell "Type in English and press space(add space) to get converted to tamil" [ref=e57]
+                                        - row "Save Export" [ref=e58]:
+                                          - cell "Save Export" [ref=e59]:
+                                            - button "Save" [ref=e60]
+                                            - button "Export" [ref=e61]
+                                        - row "Do not copy paste type yourself word by word. eg:tamil blog or your name" [ref=e62]:
+                                          - cell "Do not copy paste type yourself word by word. eg:tamil blog or your name" [ref=e63]
+                                        - row "வணக்கம்" [ref=e64]:
+                                          - cell "வணக்கம்" [ref=e65]:
+                                            - textbox [ref=e66]: வணக்கம்
+                                        - row "(Press Ctrl+g to toggle between English and Tamil)" [ref=e67]:
+                                          - cell "(Press Ctrl+g to toggle between English and Tamil)" [ref=e68]
+                          - cell "These are topics related to the article that might interest you Traditional Tamil clothing sarees Tamil language tutor services Professional translation service" [ref=e69]:
+                            - insertion [ref=e70]:
+                              - generic [ref=e73]:
+                                - heading "These are topics related to the article that might interest you" [active] [level=2] [ref=e75]: Discover more
+                                - link "Traditional Tamil clothing sarees" [ref=e76] [cursor=pointer]:
+                                  - generic "Traditional Tamil clothing sarees" [ref=e77]
+                                  - img [ref=e79]
+                                - link "Tamil language tutor services" [ref=e81] [cursor=pointer]:
+                                  - generic "Tamil language tutor services" [ref=e82]
+                                  - img [ref=e84]
+                                - link "Professional translation service" [ref=e86] [cursor=pointer]:
+                                  - generic "Professional translation service" [ref=e87]
+                                  - img [ref=e89]
+                        - row "Advertisement" [ref=e91]:
+                          - cell "Advertisement" [ref=e92]:
+                            - insertion:
+                              - iframe [ref=e94]:
+                                
+        - row [ref=e95]:
+          - cell [ref=e96]
+  - insertion [ref=e97]:
+    - iframe [ref=e100]:
+      - generic [active] [ref=f7e1]:
+        - generic [ref=f7e3]:
+          - link:
+            - /url: https://googleads.g.doubleclick.net/aclk?sa=l&ai=CLqd8d0x-aaa2It7LjMwPnoOFcaLSmIOFAZvtpNGIFPjXq4_RERABINeEogxgkYHsBKAB08iJmD7IAQKoAwHIA8kEqgTbAU_QdZweqZoJrb1D9WT5IC8BGf5_3tOXUTVXCXS178Z49rf29Jf133bFR8Nxj7MfY7-Q6LCHG98R4mp3ji2R9NTB01_8UFSZBxwITXclYk1sVQ2K0ZSvJVGFAzlOwX_ewPSEExM8kdqSW6kC9RQv9w0EKERq4DrzcgERxoaTbX_ZjBUYkeBgFyui-WYKR8owpAgHC698km5AcEos2Bp0b1tZi-XhsMcZDPt_u8t_eCwTcle8KWBfm4vCOFpdomwldX7CaCbGdg5N-j35d6CtZ02cwZbEBQ9t-nJgI8AEiOyd2acFiAW6jZWvU6AGAoAH04Da9xioB6fMsQKoB-LYsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCC8IgGEQARifAzIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOliPo63StraSA7EJrFVCPYvWQoCACgGYCwHICwGiDAOQAQGqDQJMS8gNAeoNEwjhz63StraSAxXeJYMDHZ5BIQ7wDQKIDgnYEwPQFQGYFgHKFgIKAPgWAYAXAbIXAhgBuhcCOAGyGAkSAqdsGAIiAQDQGAHCGQIIAQ&ae=1&gclid=EAIaIQobChMI5s2t0ra2kgMV3iWDAx2eQSEOEAEYASAAEgIj0fD_BwE&num=1&cid=CAQSrAEA56J1eaKMU6g8KM5F-AtXgN54dloInHFq8ksU8YHwGMcC2k95CZ35Fd3xtSXnexyXdeeO1UNC5PdnIZJc0T_LhbdF1IwCs9oAwheauZ9SNv5cdIH5mHhhtpTs5WQDHVqXZq1qHpf-ErpreHszuDsdVLSNQc6b_ZELi-zNDIFlwSR3nNZ8sSRgFUj8ubUxpWRj_Wt8_BxuksYooyZ7dvfjjcUYa0KbmtWkl_PjGAE&sig=AOD64_0j4VIWy8uzKwxRmj5PtLNG7stsHA&client=ca-pub-0827640844035835&rf=2&nb=2&adurl=https://www.youtube.com/watch%3Fv%3DOba3nv8XGYg%26gad_source%3D5%26gad_campaignid%3D22379054778%26gclid%3DEAIaIQobChMI5s2t0ra2kgMV3iWDAx2eQSEOEAEYASAAEgIj0fD_BwE
+          - img [ref=f7e7] [cursor=pointer]
+          - button [ref=f7e9] [cursor=pointer]:
+            - img [ref=f7e10]
+        - iframe
+```
